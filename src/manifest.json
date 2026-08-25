@@ -1,0 +1,26 @@
+{
+	"manifest_version": 1,
+	"id": "com.nasyarobby.BulletJoplin",
+	"app_min_version": "3.6",
+	"app_min_version_mobile": "3.6",
+	"version": "1.0.0",
+	"name": "Bullet Joplin",
+	"description": "A bullet journal plugin to help user implement bullet journalling in Joplin.",
+	"author": "nasyarobby",
+	"homepage_url": "https://github.com/nasyarobby/bullet-joplin",
+	"repository_url": "https://github.com/nasyarobby/bullet-joplin",
+	"keywords": [
+		"bullet-journal",
+		"productivity"
+	],
+	"categories": [
+		"productivity"
+	],
+	"platforms": [
+		"desktop",
+		"mobile"
+	],
+	"screenshots": [],
+	"icons": {},
+	"promo_tile": {}
+}
